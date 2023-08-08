@@ -2,8 +2,8 @@ Welcome to the rslike wiki!
 
 here is you find:
 
-1. Installation
-2. Adding global functions and classes
+1. [Installation](#installation)
+2. [Adding global functions and classes](#globals)
 3. API
 
 ## Installation
@@ -22,7 +22,7 @@ yarn add @rslike/std
 pnpm add @rslike/std
 ```
 
-## Adding global functions and classes
+## globals
 
 1. Install [package](#installation)
 2. In your entry file write next:
@@ -35,4 +35,12 @@ import '@rslike/std/globals';
 
 // rest your file
 ```
+
+## Option
+
+You can find API here: https://github.com/vitalics/rslike/wiki/Option
+
+## Result
+
+You can find API here: https://github.com/vitalics/rslike/wiki/Result
 

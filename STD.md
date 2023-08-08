@@ -1,1 +1,0 @@
-Standard Library consists from `Option<T>` and `Result<T,E>` classes

@@ -1,6 +1,5 @@
 `Result<T, E>` is the type used for returning and propagating errors. It is an enum with the variants, `Ok(T)`, representing success and containing a value, and `Err(E)`, representing error and containing an error value.
 
-
 ## Functions
 
 ### Ok(T)
@@ -10,6 +9,47 @@ Represents success with `T` value.
 ### Err(E)
 
 Represents fail with some error inside.
+
+## Static members
+
+### bind
+
+Bind function and return a new callable function.
+
+function result will be mapped into `Result<T,E>`
+
+``` ts
+const fn = (a: number) => a + 2;
+const newFn = Result.bind(fn);
+
+const res = newFn(1);
+res.unwrap() // 3
+newFn(10).unwrap() // 12
+
+const thrower = () => {throw new Error('shit happens :)')};
+const func = Result.bind(thrower);
+func().isErr() // true
+const err = func().unwrapErr();
+console.log(err) // {message: 'shit happens :)'}
+err instanceof Error // true
+
+// async example
+const asyncFn = () => Promise.resolve(123);
+const fn = Result.bind(asyncFn);
+
+const r = await fn();
+
+r.isOk() // true
+r.unwrap() // 123
+```
+
+### Ok
+
+Represents success
+
+### Err
+
+Represents error
 
 ## Methods
 

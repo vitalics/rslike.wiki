@@ -40,9 +40,13 @@ import '@rslike/std/globals';
 
 ## Option
 
-You can find API here: https://github.com/vitalics/rslike/wiki/Option
+`Option` is the same as for [rust `Option` object](https://doc.rust-lang.org/std/option/enum.Option.html) 
+
+You can find the `Option` API here: https://github.com/vitalics/rslike/wiki/Option
 
 ## Result
+
+`Result<T,E>` is a same as for [rust `Result` object](https://doc.rust-lang.org/std/result/index.html)
 
 You can find API here: https://github.com/vitalics/rslike/wiki/Result
 

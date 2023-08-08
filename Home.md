@@ -1,5 +1,7 @@
 Welcome to the rslike wiki!
 
+![Audi_RS_logo](https://github.com/vitalics/rslike/assets/8816260/7d3a075c-43a3-4753-88bc-8d59982e26ba)
+
 here is you find:
 
 1. [Installation](#installation)

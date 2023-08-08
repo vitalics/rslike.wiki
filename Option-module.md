@@ -19,6 +19,16 @@ represents Some value
 
 Represents nullish(`null` or `undefiend`) value
 
+## Static members
+
+### Some
+
+represents Some value
+
+### None
+
+Represents nullish(`null` or `undefiend`) value
+
 ## Methods
 
 ### expect

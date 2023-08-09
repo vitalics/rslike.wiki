@@ -10,12 +10,13 @@ here is you find:
 
 ## Reasons to install @rsLike/std?
 
-1. Less undefined behavior, when using Option and Result.
-2. Well tested. `100% test coverage`
-3. JSDoc with examples.
-4. Typescript ready - d.ts types are generated with tsc.
-5. first-class `CJS` and `ESM` support.
-6. Deno?
+1. Less undefined behavior, when using `Option` and `Result`.
+2. Zero library
+3. Well tested. `100% test coverage`
+4. JSDoc with examples.
+5. Typescript ready - d.ts types are generated with tsc.
+6. first-class `CJS` and `ESM` support.
+7. Deno?
 
 ## Installation
 

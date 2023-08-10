@@ -11,11 +11,15 @@ const resFromBackend = Bind(async () => return await (await fetch('<args>')).jso
 
 const json = match(resFromBackend, (res) => {
    return match(res, (unwrapped) => {
-     console.log('JSON is:', unwrapped)
+     console.log('JSON is:', unwrapped);
+     return
    }, () => {
      console.log('JSON is None')
    })
 }, (e) => {
  console.log('Error:', e)
-})
+});
+
+console.log(json); // YOUR JSON from Backend
+
 ```

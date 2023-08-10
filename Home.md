@@ -51,21 +51,21 @@ import '@rslike/std/globals';
 
 ## Option
 
-`Option` is the same as for [rust `Option` object](https://doc.rust-lang.org/std/option/enum.Option.html) 
+`Option` is the same as for [rust `Option` object](https://doc.rust-lang.org/std/option/enum.Option.html)
 
-You can find the `Option` API here: https://github.com/vitalics/rslike/wiki/Option
+You can find the `Option` API [here](./Option)
 
 ## Result
 
 `Result<T,E>` is a same as for [rust `Result` object](https://doc.rust-lang.org/std/result/index.html)
 
-You can find API here: https://github.com/vitalics/rslike/wiki/Result
+You can find API [here](./Result)
 
 ## Bind
 
 Wraps function call into `Result<Option<T>, E>`. Easily to combine with match function
 
-You can find API and examples here: https://github.com/vitalics/rslike/wiki/Bind
+You can find API and examples [here](./Bind)
 
 ## Match
 
@@ -75,4 +75,4 @@ If result is `Ok` or `Some` - 1 callback will be executed
 
 If result is `Err` or `None` - 2 callback will be executed
 
-You can find API and examples here: https://github.com/vitalics/rslike/wiki/Match
+You can find API and examples [here](./Match)

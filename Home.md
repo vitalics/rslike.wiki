@@ -61,3 +61,18 @@ You can find the `Option` API here: https://github.com/vitalics/rslike/wiki/Opti
 
 You can find API here: https://github.com/vitalics/rslike/wiki/Result
 
+## Bind
+
+Wraps function call into `Result<Option<T>, E>`. Easily to combine with match function
+
+You can find API and examples here: https://github.com/vitalics/rslike/wiki/Bind
+
+## Match
+
+unwraps `Option` or `Result` and execute one of 2 callbacks depending on result.
+
+If result is `Ok` or `Some` - 1 callback will be executed
+
+If result is `Err` or `None` - 2 callback will be executed
+
+You can find API and examples here: https://github.com/vitalics/rslike/wiki/Match

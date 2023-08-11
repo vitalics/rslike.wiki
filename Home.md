@@ -61,6 +61,12 @@ You can find the `Option` API [here](./Option)
 
 You can find API [here](./Result)
 
+## Async
+
+Tries to resolve `Promise<T>` into `Result<Option<T>, E>`.
+
+You can find API and examples [here](./Async)
+
 ## Bind
 
 Wraps function call into `Result<Option<T>, E>`. Easily to combine with match function

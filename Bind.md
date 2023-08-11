@@ -10,7 +10,10 @@ Function `result` will be mapped into `Ok(Some(result))`.
 
 `undefined` function result will mapped into `Ok(None())`.
 
-## Examples
+See [async](./Async) If you would like to handle `Promise` object.
+
+# Examples
+
 ``` ts
 const fn = (a: number) => a + 2;
 const newFn = Bind(fn);

@@ -2,15 +2,15 @@
 
 Tries to resolve async value into `Result<Option<T>,E>`.
 
-NOTE: Returned promise will never calls catch function, since Promise always resolved as success, whenever error or not.
+NOTE: Returned promise will never calls catch function, since `Promise` always resolved as success, whenever error or not.
 
-Promise result will be mapped into Ok(Some(result))
+Promise result will be mapped into `Ok(Some(result))`
 
-undefined will be mapped into Ok(None())
+undefined will be mapped into `Ok(None())`
 
-[Bind](./Bind.md) - If you want to bind whole (async or not) function, not a Promise.
+See [Bind](./Bind) if you want to bind whole (async or not) function, not a `Promise`.
 
-[match](./Match.md) if you would like to unwrap `Result` or `Option` successfully.
+See [match](./Match) if you would like to unwrap `Result` or `Option` successfully.
 
 ## Example
 

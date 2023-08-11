@@ -1,3 +1,5 @@
+# Overview
+
 Function decorator. Combines Result and Option modules. Make the function safe to execute.
 
 Wraps function and return new function with binded context.

@@ -1,3 +1,5 @@
+# Overview
+
 The `match` function is a safe way to unwrap the `Result` or `Option` instance.
 
 Non `Option` or `Result` instance will throw an `UndefinedBehavior` error.

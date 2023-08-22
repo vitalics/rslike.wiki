@@ -1,6 +1,7 @@
 # Overview
 
 > std package
+> 
 > from 1.x version
 
 Tries to resolve async value into `Result<Option<T>,E>`.

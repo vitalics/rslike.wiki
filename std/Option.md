@@ -1,6 +1,7 @@
 # Overview
 
 > std package
+> 
 > from 1.x version
 
 Type `Option` represents an optional value: every `Option` is either `Some` and contains a value, or `None`, and does not. `Option` have a number of uses:

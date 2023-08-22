@@ -1,6 +1,7 @@
 # Overview
 
 > std package
+> 
 > from 1.x version
 
 Function decorator. Combines Result and Option modules. Make the function safe to execute.

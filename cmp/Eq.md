@@ -1,6 +1,7 @@
 # Overview
 
 > `cmp` package
+>
 > from 2.x version
 
 Type for equality comparisons which are equivalence relations.

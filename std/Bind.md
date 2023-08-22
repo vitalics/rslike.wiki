@@ -1,7 +1,7 @@
 # Overview
 
 > std package
-> 
+>
 > from 1.x version
 
 Function decorator. Combines Result and Option modules. Make the function safe to execute.
@@ -16,7 +16,7 @@ Function `result` will be mapped into `Ok(Some(result))`.
 
 See [async](./Async) If you would like to handle `Promise` object.
 
-# Examples
+## Examples
 
 ``` ts
 const fn = (a: number) => a + 2;

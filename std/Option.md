@@ -1,7 +1,7 @@
 # Overview
 
 > std package
-> 
+>
 > from 1.x version
 
 Type `Option` represents an optional value: every `Option` is either `Some` and contains a value, or `None`, and does not. `Option` have a number of uses:
@@ -343,6 +343,7 @@ x.isSomeAnd(x => x > 1 ) === false // true
 ```
 
 ### getOrInsert
+
 Inserts value into the option if it is `None`, then returns a mutable reference to the contained value.
 
 See also `insert`, which updates the value even if the option already contains `Some`.

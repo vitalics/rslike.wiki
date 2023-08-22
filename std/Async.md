@@ -1,7 +1,7 @@
 # Overview
 
 > std package
-> 
+>
 > from 1.x version
 
 Tries to resolve async value into `Result<Option<T>,E>`.
@@ -34,5 +34,4 @@ resule.unwrapErr() // Argument should be odd
 await Async(undefined) // Ok(None())
 await Async(Promise.resolve(undefiend)) // Ok(None())
 await Async(Promise.resolve(123)) // Ok(Some(123))
-
 ```

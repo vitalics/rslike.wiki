@@ -1,7 +1,7 @@
 # Overview
 
 > `cmp` package
-> 
+>
 > from 2.x version
 
 Typescript type for types that form a partial order.
@@ -18,7 +18,7 @@ The methods of this type must be consistent with each other and with those of `P
 - `a != b` if and only if `!(a == b)`.
 Conditions 2–5 above are ensured by the default implementation. Condition 6 is already ensured by PartialEq.
 
-If `Ord` is also implemented for this and `T`, it must also be consistent with `partialCompare` (see the documentation of that type for the exact requirements). It’s easy to accidentally make them disagree by deriving some of the traits and manually implementing others.
+If `Ord` is also implemented for `this` and `T`, it must also be consistent with `partialCompare` (see the documentation of that type for the exact requirements). It’s easy to accidentally make them disagree by deriving some of the traits and manually implementing others.
 
 The comparison must satisfy, for all a, b and c:
 
@@ -45,5 +45,4 @@ class Person implements PartialOrd {
     return Some(this.compare(other))
   }
 }
-
 ```

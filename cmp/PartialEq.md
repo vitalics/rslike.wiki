@@ -1,7 +1,7 @@
 # Overview
 
 > `cmp` package
-> 
+>
 > from 2.x version
 
 Typescript type for equality comparisons.

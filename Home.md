@@ -19,9 +19,7 @@ here is you find:
 7. `2kB` for min+gzip and `7.6kB` for minified. See in [bundlefobia](https://bundlephobia.com/package/@rslike/std@1.4.2).
 8. Deno?
 
-## Installation
-
-### Standard library
+## Standard library
 
 Installation
 
@@ -33,7 +31,7 @@ yarn add @rslike/std
 pnpm add @rslike/std
 ```
 
-### Comparison
+## Comparison package
 
 Installation
 
@@ -45,9 +43,13 @@ yarn add @rslike/cmp
 pnpm add @rslike/cmp
 ```
 
+### About `cmp` package
+
+`cmp` or Comparison package allows define your custom compares structures between each others.
+
 ## globals
 
-1. Install [package](#installation)
+1. Install package type (`std` and/or `cmp`)
 2. In your entry file write next:
 
 ```typescript
@@ -95,10 +97,10 @@ You can find API and examples [here](./Bind)
 
 > part of the std package
 
-unwraps `Option` or `Result` and execute one of 2 callbacks depending on result.
+unwraps `boolean`, `Option` or `Result` and execute one of 2 callbacks depending on result.
 
-If result is `Ok` or `Some` - 1 callback will be executed
+If result is `Ok`, `Some` or `true` - 1 callback will be executed
 
-If result is `Err` or `None` - 2 callback will be executed
+If result is `Err`, `None` or `false` - 2 callback will be executed
 
 You can find API and examples [here](./Match)

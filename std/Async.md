@@ -1,5 +1,7 @@
 # Overview
 
+> std package
+
 Tries to resolve async value into `Result<Option<T>,E>`.
 
 NOTE: Returned promise will never calls catch function, since `Promise` always resolved as success, whenever error or not.

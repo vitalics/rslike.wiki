@@ -21,18 +21,28 @@ here is you find:
 
 ## Installation
 
-NPM:
+### Standard library
+
+Installation
 
 ```bash
 npm i @rslike/std
-```
-
-YARN/PNPM:
-
-```bash
+# or
 yarn add @rslike/std
 # or
 pnpm add @rslike/std
+```
+
+### Comparison
+
+Installation
+
+```bash
+npm i @rslike/cmp
+# or
+yarn add @rslike/cmp
+# or
+pnpm add @rslike/cmp
 ```
 
 ## globals
@@ -44,12 +54,14 @@ pnpm add @rslike/std
 // your main file
 
 // add global types in globalThis: Some, None, Option, Result, Ok, Err functions
-import '@rslike/std/globals';
+import '@rslike/<package>/globals';
 
 // rest your file
 ```
 
 ## Option
+
+> part of the std package
 
 `Option` is the same as for [rust `Option` object](https://doc.rust-lang.org/std/option/enum.Option.html)
 
@@ -57,11 +69,15 @@ You can find the `Option` API [here](./Option)
 
 ## Result
 
+> part of the std package
+
 `Result<T,E>` is a same as for [rust `Result` object](https://doc.rust-lang.org/std/result/index.html)
 
 You can find API [here](./Result)
 
 ## Async
+
+> part of the std package
 
 Tries to resolve `Promise<T>` into `Result<Option<T>, E>`.
 
@@ -69,11 +85,15 @@ You can find API and examples [here](./Async)
 
 ## Bind
 
+> part of the std package
+
 Wraps function call into `Result<Option<T>, E>`. Easily to combine with match function
 
 You can find API and examples [here](./Bind)
 
 ## Match
+
+> part of the std package
 
 unwraps `Option` or `Result` and execute one of 2 callbacks depending on result.
 

@@ -1,5 +1,8 @@
 # Overview
 
+> `cmp` package
+> from 2.x version
+
 Typescript type for equality comparisons.
 
 `x.equals(y)` can also be written `x == y`, and `x.notEquals(y)` can be written `x != y`. We use the easier-to-read infix notation in the remainder of this documentation.

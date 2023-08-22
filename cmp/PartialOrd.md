@@ -1,5 +1,8 @@
 # Overview
 
+> `cmp` package
+> from 2.x version
+
 Typescript type for types that form a partial order.
 
 The `lt`, `le`, `gt`, and `ge` methods of this type cannot be called using the `<`, `<=`, `>`, and `>=` operators.

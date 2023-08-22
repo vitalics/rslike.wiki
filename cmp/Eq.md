@@ -1,5 +1,8 @@
 # Overview
 
+> `cmp` package
+> from 2.x version
+
 Type for equality comparisons which are equivalence relations.
 
 This means, that in addition to `a == b` and `a != b` being strict inverses, the equality must be (for all a, b and c):

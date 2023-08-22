@@ -1,5 +1,8 @@
 # Overview
 
+> `cmp` package
+> from 2.x version
+
 An Ordering is the result of a comparison between two values.
 
 NOTE: Constructor is private, you cannot call this instance with new keyword.

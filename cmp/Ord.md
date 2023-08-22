@@ -1,5 +1,8 @@
 # Overview
 
+> `cmp` package
+> from 2.x version
+
 Typescript type for types that form a total order.
 
 Implementations must be consistent with the

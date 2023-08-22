@@ -1,6 +1,7 @@
 # Overview
 
 > std package
+> from 1.x version
 
 The `match` function is a safe way to unwrap the `Result` or `Option` instance.
 

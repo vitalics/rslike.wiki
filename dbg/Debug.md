@@ -42,18 +42,20 @@ console.log('variable name: ', information.name) // variable name: b
 console.log('type: ', information.type) // type: symbol
 ```
 
-## Options
+### Options
 
-`dbg` function is also supports custom options.
+- `fn` - arrow function.
+- `opts` - object with next arguments
+  - `prefix` - prefix before message. Default is `dbg | `
+  - `outputFunction` - function to print output. Default is `console.log`
+  - `delimiter` - delimiter between variable name and it's value.
 
-- `skipConsoleLog` - do not print information debug information in `console.log`
-- `delimiter` - custom delimiter between variable name and it's value. Default is `:(space)`.
+### Returns
 
-## Returns
+Returns an object with next fields:
 
-`dbg` function returns an `object` with the next fields.
-
-- `name` - variable name.
+- `name` - variable name
+- `type` - returns from `typeof` operator.
 - `value` - variable value.
-- `type` - `typeof` result for variable value.
-- `message` - message that will be printed into `console.log`.
+- `prefix` - called prefix from options
+- `delimiter` - called delimiter from options

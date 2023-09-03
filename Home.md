@@ -43,9 +43,28 @@ yarn add @rslike/cmp
 pnpm add @rslike/cmp
 ```
 
-### About `cmp` package
+### About `cmp`
 
 `cmp` or Comparison package allows define your custom compares structures between each others.
+
+
+## Debug package
+
+Installation
+
+```bash
+npm i @rslike/dbg
+# or
+yarn add @rslike/dbg
+# or
+pnpm add @rslike/dbg
+```
+
+### About `dbg`
+
+`dbg` package allows to print information about variable and it's type.
+
+You can find the `Debug` API [here](./Debug)
 
 ## globals
 
